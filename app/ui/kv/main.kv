@@ -1,0 +1,62 @@
+#:kivy 2.3.0
+#
+# App shell: a top bar + bottom navigation across the five MVP screens.
+# Screen bodies are placeholders for Week 1 — each becomes its own component
+# in later phases (Phase 3+). Designed touch-first for Android.
+
+MDBoxLayout:
+    orientation: "vertical"
+
+    MDTopAppBar:
+        title: "Fitness"
+        elevation: 2
+
+    MDBottomNavigation:
+        panel_color: app.theme_cls.primary_color
+        selected_color_background: app.theme_cls.primary_dark
+        text_color_active: 1, 1, 1, 1
+
+        MDBottomNavigationItem:
+            name: "dashboard"
+            text: "Home"
+            icon: "home"
+            MDLabel:
+                text: "Dashboard"
+                halign: "center"
+                font_style: "H5"
+
+        MDBottomNavigationItem:
+            name: "workouts"
+            text: "Workouts"
+            icon: "dumbbell"
+            MDLabel:
+                text: "Workout Log"
+                halign: "center"
+                font_style: "H5"
+
+        MDBottomNavigationItem:
+            name: "exercises"
+            text: "Library"
+            icon: "book-open-variant"
+            MDLabel:
+                text: "Exercise Library"
+                halign: "center"
+                font_style: "H5"
+
+        MDBottomNavigationItem:
+            name: "progress"
+            text: "Progress"
+            icon: "chart-line"
+            MDLabel:
+                text: "Progress"
+                halign: "center"
+                font_style: "H5"
+
+        MDBottomNavigationItem:
+            name: "settings"
+            text: "Settings"
+            icon: "cog"
+            MDLabel:
+                text: "Settings"
+                halign: "center"
+                font_style: "H5"

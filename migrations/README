@@ -1,0 +1,19 @@
+Alembic migrations for the Fitness App.
+
+The database URL and target metadata come from the app (migrations/env.py),
+not from alembic.ini.
+
+Common commands (run from the project root, inside your virtualenv):
+
+  # Create the first migration from the current models:
+  alembic revision --autogenerate -m "initial schema"
+
+  # Apply migrations up to the latest:
+  alembic upgrade head
+
+  # Roll back one revision:
+  alembic downgrade -1
+
+  # Show current revision / history:
+  alembic current
+  alembic history

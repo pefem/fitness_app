@@ -1,0 +1,7 @@
+# Dev / test / CI tooling. No GUI (Kivy) needed — tests exercise the data layer,
+# which keeps CI fast and avoids SDL/system-lib requirements.
+sqlalchemy>=2.0,<2.1
+alembic>=1.13
+pytest>=8.0
+ruff>=0.5
+pre-commit>=3.7

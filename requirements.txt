@@ -1,0 +1,5 @@
+# Runtime dependencies for the app (desktop dev + what Buildozer packages).
+kivy==2.3.0
+kivymd==1.2.0
+pillow
+sqlalchemy>=2.0,<2.1

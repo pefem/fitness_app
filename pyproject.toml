@@ -1,0 +1,18 @@
+[project]
+name = "fitness-app"
+version = "0.1.0"
+description = "Cross-platform fitness tracking app — Android MVP (Python / KivyMD / SQLAlchemy)."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+# Alembic writes generated code here; don't lint it.
+extend-exclude = ["migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
